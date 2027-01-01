@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "generated_at": "2027-01-01T07:25:55.073212+00:00",
+  "generated_at": "2027-01-01T20:21:22.427226+00:00",
   "pages": 2000,
-  "chunks": 3421,
+  "chunks": 3422,
   "failed_pages": 0,
   "sources_policy": "official-first",
   "crawler_version": "0.5",
